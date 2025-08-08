@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KVKK - Holiday Inn İstanbul Şişli</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; background: #f8f9fa; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .header { background: #216245; color: white; text-align: center; padding: 40px 20px; }
+        .content { background: white; padding: 30px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { font-size: 2rem; margin-bottom: 10px; }
+        h2 { color: #216245; margin: 30px 0 15px 0; border-bottom: 2px solid #216245; padding-bottom: 5px; }
+        h3 { color: #216245; margin: 20px 0 10px 0; }
+        p { margin-bottom: 15px; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        .info-box { background: #f8f9fa; border-left: 4px solid #216245; padding: 15px; margin: 20px 0; }
+        .form-section { background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 30px 0; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; color: #216245; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; }
+        input:focus, select:focus, textarea:focus { border-color: #216245; outline: none; }
+        textarea { height: 100px; resize: vertical; }
+        .checkbox-group { display: flex; align-items: flex-start; gap: 10px; margin: 15px 0; }
+        .checkbox-group input { width: auto; }
+        .submit-btn { background: #216245; color: white; padding: 12px 30px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: bold; }
+        .submit-btn:hover { background: #1a4d37; }
+        .contact-info { background: #e8f5e8; padding: 15px; border-radius: 4px; margin: 20px 0; }
+        @media (max-width: 768px) {
+            .container { padding: 10px; }
+            .content { padding: 20px; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>KVKK - Kişisel Verilerin Korunması</h1>
+        <p>Holiday Inn İstanbul Şişli</p>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <h2>Veri Sorumlusu</h2>
+            <div class="info-box">
+                <strong>Holiday Inn İstanbul Şişli</strong><br>
+                19 Mayıs Mah. Halaskargazi Cad. No: 206 34360 Şişli / İstanbul<br>
+                Telefon: +90 (212) 373 38 00<br>
+                E-posta: info@hisisli.com
+            </div>
+
+            <h2>Kişisel Veri İşleme</h2>
+            <p>6698 sayılı KVKK kapsamında kişisel verilerinizi aşağıdaki amaçlarla işlemekteyiz:</p>
+            <ul>
+                <li>Rezervasyon ve konaklama hizmetleri</li>
+                <li>Müşteri hizmetleri ve iletişim</li>
+                <li>Yasal yükümlülüklerin yerine getirilmesi</li>
+                <li>Hizmet kalitesinin geliştirilmesi</li>
+            </ul>
+
+            <h2>Veri Sahibi Hakları</h2>
+            <p>KVKK'nın 11. maddesi kapsamında aşağıdaki haklara sahipsiniz:</p>
+            <ul>
+                <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme</li>
+                <li>İşlenen verilerinize erişim sağlama</li>
+                <li>Hatalı verilerin düzeltilmesini talep etme</li>
+                <li>Belirli koşullarda verilerin silinmesini isteme</li>
+                <li>Veri aktarımı hakkında bilgi alma</li>
+                <li>İşleme faaliyetine itiraz etme</li>
+            </ul>
+
+            <h2>Başvuru Yöntemleri</h2>
+            <div class="contact-info">
+                <strong>İletişim:</strong><br>
+                E-posta: info@hisisli.com<br>
+                Telefon: +90 (212) 373 38 00<br>
+                <em>Başvurularınız 30 gün içerisinde yanıtlanacaktır.</em>
+            </div>
+
+            <div class="form-section">
+                <h3>KVKK Başvuru Formu</h3>
+                <form action="/kvkk-basvuru" method="POST">
+                    <div class="form-group">
+                        <label for="name">Ad Soyad *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-posta *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="request">Talep Türü *</label>
+                        <select id="request" name="request" required>
+                            <option value="">Seçiniz</option>
+                            <option value="bilgi">Verilerimin işlenip işlenmediğini öğrenmek istiyorum</option>
+                            <option value="erisim">Verilerime erişim istiyorum</option>
+                            <option value="duzeltme">Verilerimin düzeltilmesini istiyorum</option>
+                            <option value="silme">Verilerimin silinmesini istiyorum</option>
+                            <option value="itiraz">İşleme itiraz ediyorum</option>
+                            <option value="diger">Diğer</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mesaj *</label>
+                        <textarea id="message" name="message" placeholder="Talebinizi detaylandırın..." required></textarea>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent">Bu form verilerinin işlenmesine onay veriyorum. *</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Başvuru Gönder</button>
+                </form>
+            </div>
+
+            <div class="info-box">
+                <strong>Son Güncelleme:</strong> 15 Aralık 2024<br>
+                Bu belge KVKK uyum çerçevesinde hazırlanmıştır.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
